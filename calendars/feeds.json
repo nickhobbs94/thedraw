@@ -231,7 +231,8 @@
    "family": "football",
    "group": "Scottish Premiership",
    "competitions": [
-    "scottish-premiership"
+    "scottish-premiership",
+    "scottish-cup"
    ]
   },
   {
@@ -254,6 +255,7 @@
    "competitions": [
     "premier-league",
     "uefa-europa-league",
+    "fa-cup",
     "efl-cup"
    ]
   },
@@ -398,7 +400,8 @@
    "group": "Premier League",
    "competitions": [
     "premier-league",
-    "uefa-champions-league"
+    "uefa-champions-league",
+    "fa-cup"
    ]
   },
   {
@@ -421,7 +424,8 @@
    "group": "Premier League",
    "competitions": [
     "premier-league",
-    "uefa-champions-league"
+    "uefa-champions-league",
+    "fa-cup"
    ]
   },
   {
@@ -666,7 +670,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -677,7 +682,8 @@
    "group": "Premier League",
    "competitions": [
     "premier-league",
-    "uefa-conference-league"
+    "uefa-conference-league",
+    "fa-cup"
    ]
   },
   {
@@ -821,7 +827,8 @@
    "group": "Scottish Premiership",
    "competitions": [
     "scottish-premiership",
-    "uefa-europa-league"
+    "uefa-europa-league",
+    "scottish-cup"
    ]
   },
   {
@@ -864,7 +871,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -984,7 +992,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -1010,6 +1019,7 @@
    "competitions": [
     "premier-league",
     "uefa-europa-league",
+    "fa-cup",
     "efl-cup"
    ]
   },
@@ -1133,7 +1143,8 @@
    "family": "football",
    "group": "Scottish Premiership",
    "competitions": [
-    "scottish-premiership"
+    "scottish-premiership",
+    "scottish-cup"
    ]
   },
   {
@@ -1143,7 +1154,8 @@
    "family": "football",
    "group": "Scottish Premiership",
    "competitions": [
-    "scottish-premiership"
+    "scottish-premiership",
+    "scottish-cup"
    ]
   },
   {
@@ -1277,6 +1289,7 @@
    "group": "Premier League",
    "competitions": [
     "premier-league",
+    "fa-cup",
     "efl-cup"
    ]
   },
@@ -1287,7 +1300,8 @@
    "family": "football",
    "group": "Scottish Premiership",
    "competitions": [
-    "scottish-premiership"
+    "scottish-premiership",
+    "scottish-cup"
    ]
   },
   {
@@ -1368,7 +1382,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -1575,7 +1590,8 @@
    "group": "Scottish Premiership",
    "competitions": [
     "scottish-premiership",
-    "uefa-conference-league"
+    "uefa-conference-league",
+    "scottish-cup"
    ]
   },
   {
@@ -1586,6 +1602,7 @@
    "group": "Scottish Premiership",
    "competitions": [
     "scottish-premiership",
+    "scottish-cup",
     "scottish-league-cup"
    ]
   },
@@ -1621,7 +1638,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -1681,7 +1699,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -1851,7 +1870,8 @@
    "family": "football",
    "group": "Scottish Premiership",
    "competitions": [
-    "scottish-premiership"
+    "scottish-premiership",
+    "scottish-cup"
    ]
   },
   {
@@ -1933,7 +1953,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -2007,6 +2028,7 @@
    "competitions": [
     "premier-league",
     "uefa-champions-league",
+    "fa-cup",
     "efl-cup"
    ]
   },
@@ -2137,6 +2159,7 @@
    "competitions": [
     "premier-league",
     "uefa-champions-league",
+    "fa-cup",
     "efl-cup"
    ]
   },
@@ -2148,7 +2171,8 @@
    "group": "Premier League",
    "competitions": [
     "premier-league",
-    "uefa-champions-league"
+    "uefa-champions-league",
+    "fa-cup"
    ]
   },
   {
@@ -2203,8 +2227,7 @@
    "family": "football",
    "group": "A-League Men",
    "competitions": [
-    "a-league-men",
-    "acl-two"
+    "a-league-men"
    ]
   },
   {
@@ -2300,7 +2323,8 @@
    "family": "football",
    "group": "Scottish Premiership",
    "competitions": [
-    "scottish-premiership"
+    "scottish-premiership",
+    "scottish-cup"
    ]
   },
   {
@@ -2415,7 +2439,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -2500,7 +2525,6 @@
    "competitions": [
     "fifa-world-cup",
     "world-cup-qualifiers",
-    "uefa-euro",
     "uefa-nations-league",
     "friendlies"
    ]
@@ -2512,7 +2536,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -2694,6 +2719,7 @@
    "group": "Scottish Premiership",
    "competitions": [
     "scottish-premiership",
+    "scottish-cup",
     "scottish-league-cup"
    ]
   },
@@ -3009,7 +3035,8 @@
    "family": "football",
    "group": "Scottish Premiership",
    "competitions": [
-    "scottish-premiership"
+    "scottish-premiership",
+    "scottish-cup"
    ]
   },
   {
@@ -3019,7 +3046,8 @@
    "family": "football",
    "group": "Scottish Premiership",
    "competitions": [
-    "scottish-premiership"
+    "scottish-premiership",
+    "scottish-cup"
    ]
   },
   {
@@ -3090,6 +3118,7 @@
    "competitions": [
     "premier-league",
     "uefa-europa-league",
+    "fa-cup",
     "efl-cup"
    ]
   },
@@ -3198,7 +3227,8 @@
    "family": "football",
    "group": "National teams",
    "competitions": [
-    "concacaf-nations-league"
+    "concacaf-nations-league",
+    "uefa-euro"
    ]
   },
   {
@@ -3208,7 +3238,8 @@
    "family": "football",
    "group": "National teams",
    "competitions": [
-    "concacaf-nations-league"
+    "concacaf-nations-league",
+    "uefa-euro"
    ]
   },
   {
@@ -3263,7 +3294,8 @@
    "family": "football",
    "group": "Premier League",
    "competitions": [
-    "premier-league"
+    "premier-league",
+    "fa-cup"
    ]
   },
   {
@@ -3617,6 +3649,16 @@
    ]
   },
   {
+   "slug": "football-women-aruba",
+   "name": "Aruba (Women's football)",
+   "short": "Aruba",
+   "family": "football-women",
+   "group": "National teams",
+   "competitions": [
+    "womens-friendlies"
+   ]
+  },
+  {
    "slug": "football-women-australia",
    "name": "Australia (Women's football)",
    "short": "Australia",
@@ -3646,7 +3688,8 @@
    "family": "football-women",
    "group": "National teams",
    "competitions": [
-    "womens-asian-cup"
+    "womens-asian-cup",
+    "womens-friendlies"
    ]
   },
   {
@@ -3657,6 +3700,16 @@
    "group": "National teams",
    "competitions": [
     "womens-euro",
+    "womens-friendlies"
+   ]
+  },
+  {
+   "slug": "football-women-bhutan",
+   "name": "Bhutan (Women's football)",
+   "short": "Bhutan",
+   "family": "football-women",
+   "group": "National teams",
+   "competitions": [
     "womens-friendlies"
    ]
   },
@@ -4105,6 +4158,16 @@
    "slug": "football-women-hong-kong",
    "name": "Hong Kong (Women's football)",
    "short": "Hong Kong",
+   "family": "football-women",
+   "group": "National teams",
+   "competitions": [
+    "womens-friendlies"
+   ]
+  },
+  {
+   "slug": "football-women-hungary",
+   "name": "Hungary (Women's football)",
+   "short": "Hungary",
    "family": "football-women",
    "group": "National teams",
    "competitions": [
@@ -4660,6 +4723,16 @@
    ]
   },
   {
+   "slug": "football-women-serbia",
+   "name": "Serbia (Women's football)",
+   "short": "Serbia",
+   "family": "football-women",
+   "group": "National teams",
+   "competitions": [
+    "womens-friendlies"
+   ]
+  },
+  {
    "slug": "football-women-seychelles",
    "name": "Seychelles (Women's football)",
    "short": "Seychelles",
@@ -4727,6 +4800,16 @@
    ]
   },
   {
+   "slug": "football-women-suriname",
+   "name": "Suriname (Women's football)",
+   "short": "Suriname",
+   "family": "football-women",
+   "group": "National teams",
+   "competitions": [
+    "womens-friendlies"
+   ]
+  },
+  {
    "slug": "football-women-sweden",
    "name": "Sweden (Women's football)",
    "short": "Sweden",
@@ -4777,7 +4860,8 @@
    "group": "National teams",
    "competitions": [
     "womens-friendlies"
-   ]
+   ],
+   "listed": false
   },
   {
    "slug": "football-women-tbd-home",
@@ -4787,7 +4871,8 @@
    "group": "National teams",
    "competitions": [
     "womens-friendlies"
-   ]
+   ],
+   "listed": false
   },
   {
    "slug": "football-women-thailand",

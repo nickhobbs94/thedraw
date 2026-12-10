@@ -17,32 +17,32 @@ Each competition also has its own calendar:
 <!-- FEEDS:START -->
 | Calendar | Subscribe URL | Matches |
 |---|---|---|
-| A-League Men | `https://footydraw.com/calendars/a-league-men.ics` | 131 |
-| Premier League | `https://footydraw.com/calendars/premier-league.ics` | 280 |
-| Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 123 |
-| UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 72 |
-| UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 72 |
-| UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 54 |
-| AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 65 |
-| AFC Champions League Two | `https://footydraw.com/calendars/acl-two.ics` | 32 |
-| FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 0 |
+| A-League Men | `https://footydraw.com/calendars/a-league-men.ics` | 126 |
+| Premier League | `https://footydraw.com/calendars/premier-league.ics` | 259 |
+| Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 109 |
+| UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 54 |
+| UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 54 |
+| UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 36 |
+| AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 41 |
+| AFC Champions League Two | `https://footydraw.com/calendars/acl-two.ics` | 14 |
+| FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 14 |
 | EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 4 |
 | Community Shield | `https://footydraw.com/calendars/community-shield.ics` | 0 |
 | UEFA Super Cup | `https://footydraw.com/calendars/uefa-super-cup.ics` | 0 |
-| Scottish Cup | `https://footydraw.com/calendars/scottish-cup.ics` | 0 |
+| Scottish Cup | `https://footydraw.com/calendars/scottish-cup.ics` | 10 |
 | Scottish League Cup | `https://footydraw.com/calendars/scottish-league-cup.ics` | 1 |
 | FIFA World Cup | `https://footydraw.com/calendars/fifa-world-cup.ics` | 0 |
 | World Cup qualifiers | `https://footydraw.com/calendars/world-cup-qualifiers.ics` | 0 |
 | AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 1 |
-| UEFA European Championship | `https://footydraw.com/calendars/uefa-euro.ics` | 0 |
+| UEFA European Championship | `https://footydraw.com/calendars/uefa-euro.ics` | 192 |
 | UEFA Nations League | `https://footydraw.com/calendars/uefa-nations-league.ics` | 24 |
 | Copa América | `https://footydraw.com/calendars/copa-america.ics` | 0 |
 | Concacaf Gold Cup | `https://footydraw.com/calendars/gold-cup.ics` | 0 |
 | Concacaf Nations League | `https://footydraw.com/calendars/concacaf-nations-league.ics` | 8 |
 | Africa Cup of Nations | `https://footydraw.com/calendars/afcon.ics` | 48 |
 | Olympic men's football | `https://footydraw.com/calendars/olympics-men.ics` | 0 |
-| International friendlies | `https://footydraw.com/calendars/friendlies.ics` | 4 |
-| A-League Women | `https://footydraw.com/calendars/a-league-women.ics` | 85 |
+| International friendlies | `https://footydraw.com/calendars/friendlies.ics` | 3 |
+| A-League Women | `https://footydraw.com/calendars/a-league-women.ics` | 81 |
 | FIFA Women's World Cup | `https://footydraw.com/calendars/womens-world-cup.ics` | 0 |
 | AFC Women's Asian Cup | `https://footydraw.com/calendars/womens-asian-cup.ics` | 0 |
 | UEFA Women's Euro | `https://footydraw.com/calendars/womens-euro.ics` | 0 |
@@ -50,7 +50,7 @@ Each competition also has its own calendar:
 | Copa América Femenina | `https://footydraw.com/calendars/copa-america-femenina.ics` | 0 |
 | Women's Africa Cup of Nations | `https://footydraw.com/calendars/wafcon.ics` | 0 |
 | Olympic women's football | `https://footydraw.com/calendars/olympics-women.ics` | 0 |
-| Women's international friendlies | `https://footydraw.com/calendars/womens-friendlies.ics` | 58 |
+| Women's international friendlies | `https://footydraw.com/calendars/womens-friendlies.ics` | 21 |
 | NRL | `https://footydraw.com/calendars/nrl.ics` | 219 |
 | Rugby League World Cup | `https://footydraw.com/calendars/rlwc.ics` | 0 |
 | AFL | `https://footydraw.com/calendars/afl.ics` | 218 |
