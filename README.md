@@ -18,8 +18,8 @@ Each competition also has its own calendar:
 | Calendar | Subscribe URL | Matches |
 |---|---|---|
 | A-League Men | `https://footydraw.com/calendars/a-league-men.ics` | 126 |
-| Premier League | `https://footydraw.com/calendars/premier-league.ics` | 259 |
-| Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 109 |
+| Premier League | `https://footydraw.com/calendars/premier-league.ics` | 251 |
+| Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 103 |
 | UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 54 |
 | UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 54 |
 | UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 36 |
