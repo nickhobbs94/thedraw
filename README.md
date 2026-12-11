@@ -25,7 +25,7 @@ Each competition also has its own calendar:
 | UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 36 |
 | AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 41 |
 | AFC Champions League Two | `https://footydraw.com/calendars/acl-two.ics` | 8 |
-| FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 14 |
+| FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 13 |
 | EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 4 |
 | Community Shield | `https://footydraw.com/calendars/community-shield.ics` | 0 |
 | UEFA Super Cup | `https://footydraw.com/calendars/uefa-super-cup.ics` | 0 |
@@ -43,14 +43,14 @@ Each competition also has its own calendar:
 | Olympic men's football | `https://footydraw.com/calendars/olympics-men.ics` | 0 |
 | International friendlies | `https://footydraw.com/calendars/friendlies.ics` | 3 |
 | A-League Women | `https://footydraw.com/calendars/a-league-women.ics` | 81 |
-| FIFA Women's World Cup | `https://footydraw.com/calendars/womens-world-cup.ics` | 0 |
+| FIFA Women's World Cup | `https://footydraw.com/calendars/womens-world-cup.ics` | 64 |
 | AFC Women's Asian Cup | `https://footydraw.com/calendars/womens-asian-cup.ics` | 0 |
 | UEFA Women's Euro | `https://footydraw.com/calendars/womens-euro.ics` | 0 |
 | Concacaf W Gold Cup | `https://footydraw.com/calendars/w-gold-cup.ics` | 0 |
 | Copa América Femenina | `https://footydraw.com/calendars/copa-america-femenina.ics` | 0 |
 | Women's Africa Cup of Nations | `https://footydraw.com/calendars/wafcon.ics` | 0 |
 | Olympic women's football | `https://footydraw.com/calendars/olympics-women.ics` | 0 |
-| Women's international friendlies | `https://footydraw.com/calendars/womens-friendlies.ics` | 19 |
+| Women's international friendlies | `https://footydraw.com/calendars/womens-friendlies.ics` | 12 |
 | NRL | `https://footydraw.com/calendars/nrl.ics` | 219 |
 | Rugby League World Cup | `https://footydraw.com/calendars/rlwc.ics` | 0 |
 | AFL | `https://footydraw.com/calendars/afl.ics` | 218 |
