@@ -18,7 +18,7 @@ Each competition also has its own calendar:
 | Calendar | Subscribe URL | Matches |
 |---|---|---|
 | A-League Men | `https://footydraw.com/calendars/a-league-men.ics` | 123 |
-| Premier League | `https://footydraw.com/calendars/premier-league.ics` | 243 |
+| Premier League | `https://footydraw.com/calendars/premier-league.ics` | 240 |
 | Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 98 |
 | UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 54 |
 | UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 54 |
@@ -38,7 +38,7 @@ Each competition also has its own calendar:
 | UEFA Nations League | `https://footydraw.com/calendars/uefa-nations-league.ics` | 24 |
 | Copa América | `https://footydraw.com/calendars/copa-america.ics` | 0 |
 | Concacaf Gold Cup | `https://footydraw.com/calendars/gold-cup.ics` | 0 |
-| Concacaf Nations League | `https://footydraw.com/calendars/concacaf-nations-league.ics` | 8 |
+| Concacaf Nations League | `https://footydraw.com/calendars/concacaf-nations-league.ics` | 6 |
 | Africa Cup of Nations | `https://footydraw.com/calendars/afcon.ics` | 48 |
 | Olympic men's football | `https://footydraw.com/calendars/olympics-men.ics` | 0 |
 | International friendlies | `https://footydraw.com/calendars/friendlies.ics` | 3 |
