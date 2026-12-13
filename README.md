@@ -18,8 +18,8 @@ Each competition also has its own calendar:
 | Calendar | Subscribe URL | Matches |
 |---|---|---|
 | A-League Men | `https://footydraw.com/calendars/a-league-men.ics` | 125 |
-| Premier League | `https://footydraw.com/calendars/premier-league.ics` | 245 |
-| Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 99 |
+| Premier League | `https://footydraw.com/calendars/premier-league.ics` | 243 |
+| Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 98 |
 | UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 54 |
 | UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 54 |
 | UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 36 |
@@ -33,12 +33,12 @@ Each competition also has its own calendar:
 | Scottish League Cup | `https://footydraw.com/calendars/scottish-league-cup.ics` | 1 |
 | FIFA World Cup | `https://footydraw.com/calendars/fifa-world-cup.ics` | 0 |
 | World Cup qualifiers | `https://footydraw.com/calendars/world-cup-qualifiers.ics` | 0 |
-| AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 7 |
+| AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 9 |
 | UEFA European Championship | `https://footydraw.com/calendars/uefa-euro.ics` | 192 |
 | UEFA Nations League | `https://footydraw.com/calendars/uefa-nations-league.ics` | 24 |
 | Copa América | `https://footydraw.com/calendars/copa-america.ics` | 0 |
 | Concacaf Gold Cup | `https://footydraw.com/calendars/gold-cup.ics` | 0 |
-| Concacaf Nations League | `https://footydraw.com/calendars/concacaf-nations-league.ics` | 8 |
+| Concacaf Nations League | `https://footydraw.com/calendars/concacaf-nations-league.ics` | 6 |
 | Africa Cup of Nations | `https://footydraw.com/calendars/afcon.ics` | 48 |
 | Olympic men's football | `https://footydraw.com/calendars/olympics-men.ics` | 0 |
 | International friendlies | `https://footydraw.com/calendars/friendlies.ics` | 3 |
@@ -50,7 +50,7 @@ Each competition also has its own calendar:
 | Copa América Femenina | `https://footydraw.com/calendars/copa-america-femenina.ics` | 0 |
 | Women's Africa Cup of Nations | `https://footydraw.com/calendars/wafcon.ics` | 0 |
 | Olympic women's football | `https://footydraw.com/calendars/olympics-women.ics` | 0 |
-| Women's international friendlies | `https://footydraw.com/calendars/womens-friendlies.ics` | 2 |
+| Women's international friendlies | `https://footydraw.com/calendars/womens-friendlies.ics` | 0 |
 | NRL | `https://footydraw.com/calendars/nrl.ics` | 219 |
 | Rugby League World Cup | `https://footydraw.com/calendars/rlwc.ics` | 0 |
 | AFL | `https://footydraw.com/calendars/afl.ics` | 218 |

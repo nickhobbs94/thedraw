@@ -9,27 +9,4 @@ X-WR-CALDESC:Women's international friendlies fixtures (auto-updated)
 X-WR-TIMEZONE:Australia/Sydney
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-UID:d0e96efc99385710ccb9@thedraw
-DTSTAMP:20261212T192735Z
-DTSTART:20261205T180000Z
-DTEND:20261205T200000Z
-SUMMARY:⚽ Malta v Israel
-LOCATION:St. George's Park National Football Centre\, Burton-upon-Trent\, S
- taffordshire
-DESCRIPTION:Women's International Friendly
-CATEGORIES:Women's International Friendly
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:3f76a51e9fa0b7995101@thedraw
-DTSTAMP:20261212T192735Z
-DTSTART:20261205T201000Z
-DTEND:20261205T221000Z
-SUMMARY:⚽ France v Morocco
-LOCATION:Stade Bonal\, Montbéliard
-DESCRIPTION:Women's International Friendly
-CATEGORIES:Women's International Friendly
-STATUS:CONFIRMED
-END:VEVENT
 END:VCALENDAR
