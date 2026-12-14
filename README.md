@@ -38,7 +38,7 @@ Each competition also has its own calendar:
 | UEFA Nations League | `https://footydraw.com/calendars/uefa-nations-league.ics` | 24 |
 | Copa América | `https://footydraw.com/calendars/copa-america.ics` | 0 |
 | Concacaf Gold Cup | `https://footydraw.com/calendars/gold-cup.ics` | 0 |
-| Concacaf Nations League | `https://footydraw.com/calendars/concacaf-nations-league.ics` | 6 |
+| Concacaf Nations League | `https://footydraw.com/calendars/concacaf-nations-league.ics` | 8 |
 | Africa Cup of Nations | `https://footydraw.com/calendars/afcon.ics` | 48 |
 | Olympic men's football | `https://footydraw.com/calendars/olympics-men.ics` | 0 |
 | International friendlies | `https://footydraw.com/calendars/friendlies.ics` | 3 |
