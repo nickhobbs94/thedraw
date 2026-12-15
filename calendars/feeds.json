@@ -3228,7 +3228,8 @@
    "competitions": [
     "concacaf-nations-league",
     "uefa-euro"
-   ]
+   ],
+   "listed": false
   },
   {
    "slug": "football-tbd-home",
@@ -3239,7 +3240,8 @@
    "competitions": [
     "concacaf-nations-league",
     "uefa-euro"
-   ]
+   ],
+   "listed": false
   },
   {
    "slug": "football-thailand",
@@ -4858,7 +4860,8 @@
    "group": "National teams",
    "competitions": [
     "womens-world-cup"
-   ]
+   ],
+   "listed": false
   },
   {
    "slug": "football-women-tbd-home",
@@ -4868,7 +4871,8 @@
    "group": "National teams",
    "competitions": [
     "womens-world-cup"
-   ]
+   ],
+   "listed": false
   },
   {
    "slug": "football-women-thailand",
