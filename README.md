@@ -20,10 +20,10 @@ Each competition also has its own calendar:
 | A-League Men | `https://footydraw.com/calendars/a-league-men.ics` | 123 |
 | Premier League | `https://footydraw.com/calendars/premier-league.ics` | 240 |
 | Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 97 |
-| UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 54 |
+| UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 45 |
 | UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 54 |
 | UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 36 |
-| AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 34 |
+| AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 33 |
 | AFC Champions League Two | `https://footydraw.com/calendars/acl-two.ics` | 6 |
 | FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 14 |
 | EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 4 |
@@ -33,7 +33,7 @@ Each competition also has its own calendar:
 | Scottish League Cup | `https://footydraw.com/calendars/scottish-league-cup.ics` | 1 |
 | FIFA World Cup | `https://footydraw.com/calendars/fifa-world-cup.ics` | 0 |
 | World Cup qualifiers | `https://footydraw.com/calendars/world-cup-qualifiers.ics` | 0 |
-| AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 15 |
+| AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 17 |
 | UEFA European Championship | `https://footydraw.com/calendars/uefa-euro.ics` | 192 |
 | UEFA Nations League | `https://footydraw.com/calendars/uefa-nations-league.ics` | 24 |
 | Copa América | `https://footydraw.com/calendars/copa-america.ics` | 0 |
