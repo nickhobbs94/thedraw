@@ -22,7 +22,7 @@ Each competition also has its own calendar:
 | Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 97 |
 | UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 36 |
 | UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 54 |
-| UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 36 |
+| UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 35 |
 | AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 33 |
 | AFC Champions League Two | `https://footydraw.com/calendars/acl-two.ics` | 0 |
 | FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 14 |
