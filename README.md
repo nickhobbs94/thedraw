@@ -21,19 +21,19 @@ Each competition also has its own calendar:
 | Premier League | `https://footydraw.com/calendars/premier-league.ics` | 240 |
 | Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 97 |
 | UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 36 |
-| UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 54 |
-| UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 35 |
+| UEFA Europa League | `https://footydraw.com/calendars/uefa-europa-league.ics` | 36 |
+| UEFA Conference League | `https://footydraw.com/calendars/uefa-conference-league.ics` | 18 |
 | AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 33 |
 | AFC Champions League Two | `https://footydraw.com/calendars/acl-two.ics` | 0 |
 | FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 14 |
-| EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 4 |
+| EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 8 |
 | Community Shield | `https://footydraw.com/calendars/community-shield.ics` | 0 |
 | UEFA Super Cup | `https://footydraw.com/calendars/uefa-super-cup.ics` | 0 |
 | Scottish Cup | `https://footydraw.com/calendars/scottish-cup.ics` | 10 |
 | Scottish League Cup | `https://footydraw.com/calendars/scottish-league-cup.ics` | 1 |
 | FIFA World Cup | `https://footydraw.com/calendars/fifa-world-cup.ics` | 0 |
 | World Cup qualifiers | `https://footydraw.com/calendars/world-cup-qualifiers.ics` | 0 |
-| AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 20 |
+| AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 22 |
 | UEFA European Championship | `https://footydraw.com/calendars/uefa-euro.ics` | 192 |
 | UEFA Nations League | `https://footydraw.com/calendars/uefa-nations-league.ics` | 24 |
 | Copa América | `https://footydraw.com/calendars/copa-america.ics` | 0 |
