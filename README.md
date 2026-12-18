@@ -17,7 +17,7 @@ Each competition also has its own calendar:
 <!-- FEEDS:START -->
 | Calendar | Subscribe URL | Matches |
 |---|---|---|
-| A-League Men | `https://footydraw.com/calendars/a-league-men.ics` | 123 |
+| A-League Men | `https://footydraw.com/calendars/a-league-men.ics` | 121 |
 | Premier League | `https://footydraw.com/calendars/premier-league.ics` | 240 |
 | Scottish Premiership | `https://footydraw.com/calendars/scottish-premiership.ics` | 97 |
 | UEFA Champions League | `https://footydraw.com/calendars/uefa-champions-league.ics` | 36 |
@@ -42,7 +42,7 @@ Each competition also has its own calendar:
 | Africa Cup of Nations | `https://footydraw.com/calendars/afcon.ics` | 48 |
 | Olympic men's football | `https://footydraw.com/calendars/olympics-men.ics` | 0 |
 | International friendlies | `https://footydraw.com/calendars/friendlies.ics` | 2 |
-| A-League Women | `https://footydraw.com/calendars/a-league-women.ics` | 81 |
+| A-League Women | `https://footydraw.com/calendars/a-league-women.ics` | 79 |
 | FIFA Women's World Cup | `https://footydraw.com/calendars/womens-world-cup.ics` | 64 |
 | AFC Women's Asian Cup | `https://footydraw.com/calendars/womens-asian-cup.ics` | 0 |
 | UEFA Women's Euro | `https://footydraw.com/calendars/womens-euro.ics` | 0 |
