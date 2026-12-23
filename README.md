@@ -26,14 +26,14 @@ Each competition also has its own calendar:
 | AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 33 |
 | AFC Champions League Two | `https://footydraw.com/calendars/acl-two.ics` | 16 |
 | FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 14 |
-| EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 8 |
+| EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 7 |
 | Community Shield | `https://footydraw.com/calendars/community-shield.ics` | 0 |
 | UEFA Super Cup | `https://footydraw.com/calendars/uefa-super-cup.ics` | 0 |
 | Scottish Cup | `https://footydraw.com/calendars/scottish-cup.ics` | 10 |
 | Scottish League Cup | `https://footydraw.com/calendars/scottish-league-cup.ics` | 0 |
 | FIFA World Cup | `https://footydraw.com/calendars/fifa-world-cup.ics` | 0 |
 | World Cup qualifiers | `https://footydraw.com/calendars/world-cup-qualifiers.ics` | 0 |
-| AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 32 |
+| AFC Asian Cup | `https://footydraw.com/calendars/afc-asian-cup.ics` | 36 |
 | UEFA European Championship | `https://footydraw.com/calendars/uefa-euro.ics` | 192 |
 | UEFA Nations League | `https://footydraw.com/calendars/uefa-nations-league.ics` | 24 |
 | Copa América | `https://footydraw.com/calendars/copa-america.ics` | 0 |
