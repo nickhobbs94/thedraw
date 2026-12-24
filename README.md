@@ -26,7 +26,7 @@ Each competition also has its own calendar:
 | AFC Champions League Elite | `https://footydraw.com/calendars/acl-elite.ics` | 33 |
 | AFC Champions League Two | `https://footydraw.com/calendars/acl-two.ics` | 16 |
 | FA Cup | `https://footydraw.com/calendars/fa-cup.ics` | 14 |
-| EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 7 |
+| EFL Cup | `https://footydraw.com/calendars/efl-cup.ics` | 5 |
 | Community Shield | `https://footydraw.com/calendars/community-shield.ics` | 0 |
 | UEFA Super Cup | `https://footydraw.com/calendars/uefa-super-cup.ics` | 0 |
 | Scottish Cup | `https://footydraw.com/calendars/scottish-cup.ics` | 10 |
