@@ -9,4 +9,56 @@ X-WR-CALDESC:Women's international friendlies fixtures (auto-updated)
 X-WR-TIMEZONE:Australia/Sydney
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:0cd1c634cfa48fec3183@thedraw
+DTSTAMP:20261224T072413Z
+DTSTART:20270113T030000Z
+DTEND:20270113T050000Z
+SUMMARY:⚽ Friendly · United States v Panama
+LOCATION:Dignity Health Sports Park\, Carson\, California
+DESCRIPTION:Women's International Friendly
+CATEGORIES:Women's International Friendly
+STATUS:CONFIRMED
+X-FOOTYDRAW-FEEDS:womens-friendlies
+X-FOOTYDRAW-TEAMS:football-women-panama,football-women-united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:fed266a4d64616e7410c@thedraw
+DTSTAMP:20261224T072413Z
+DTSTART:20270418T193000Z
+DTEND:20270418T213000Z
+SUMMARY:⚽ Friendly · United States v Nigeria
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:Women's International Friendly
+CATEGORIES:Women's International Friendly
+STATUS:CONFIRMED
+X-FOOTYDRAW-FEEDS:womens-friendlies
+X-FOOTYDRAW-TEAMS:football-women-nigeria,football-women-united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:5b55d159b091a4c36dcd@thedraw
+DTSTAMP:20261224T072413Z
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:⚽ Friendly · United States v Nigeria
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:Women's International Friendly
+CATEGORIES:Women's International Friendly
+STATUS:CONFIRMED
+X-FOOTYDRAW-FEEDS:womens-friendlies
+X-FOOTYDRAW-TEAMS:football-women-nigeria,football-women-united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:65aa4426d69790541430@thedraw
+DTSTAMP:20261224T072413Z
+DTSTART:20270424T193000Z
+DTEND:20270424T213000Z
+SUMMARY:⚽ Friendly · United States v Uruguay
+LOCATION:Q2 Stadium\, Austin\, Texas
+DESCRIPTION:Women's International Friendly
+CATEGORIES:Women's International Friendly
+STATUS:CONFIRMED
+X-FOOTYDRAW-FEEDS:womens-friendlies
+X-FOOTYDRAW-TEAMS:football-women-united-states,football-women-uruguay
+END:VEVENT
 END:VCALENDAR
